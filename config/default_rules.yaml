@@ -1,0 +1,42 @@
+# Default Configuration for IDAF Data Analysis Framework
+
+audit_rules:
+  # Action Item 1: Core Words
+  core_word_check:
+    enabled: true
+    require_exact_match: true
+
+  # Action Item 2: Native Synonyms
+  native_synonyms:
+    enabled: true
+    allow_dandas_as_pipes: true
+    strict_option_a:
+      enabled: true
+      fuzzy_ratio_threshold: 0.75
+      max_levenshtein_distance: 2
+      min_token_len_for_distance: 4
+
+  # Action Item 3: Transliterated Synonyms
+  transliterations:
+    enabled: true
+    enforce_lowercase: true
+    allow_pipes_match_m: true
+
+  # Action Item 4: Error Categories
+  error_categories:
+    enabled: true
+    target_delimiter: " # "
+    preserve_quoted_commas: true
+
+  # Action Item 5: Mapping Format
+  mapping_format:
+    enabled: true
+    target_date_format: "d-m"
+    prevent_timestamps: true
+
+reporting:
+  default_output_dir: "outputs"
+  generate_text_report: true
+  generate_qa_sheet: true
+  generate_clean_client_sheet: true
+  clean_client_columns: 24
