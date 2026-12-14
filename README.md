@@ -6,8 +6,8 @@ No-code web interface for running the 7-point linguistic audit, 13-gate verifica
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd "Streamlit App"
+   git clone https://github.com/keshavgupta-debug/Spreadsheet-Analysis-Framework.git
+   cd Spreadsheet-Analysis-Framework
    ```
 
 2. **Install dependencies (once):**
